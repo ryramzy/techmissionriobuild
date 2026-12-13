@@ -19,7 +19,7 @@ This document details the critical pre-flight operations and verification checks
   - `checkout.session.completed`
   - `invoice.payment_succeeded`
 - [ ] **Webhook Signing Secret**: Set `STRIPE_WEBHOOK_SECRET` to match the newly generated live webhook key.
-- [ ] **Pending 501(c)(3) Callout**: Confirm the donation screens display pending US tax-exempt statuses.
+- [ ] **501(c)(3) Callout**: Confirm the donation screens display the approved US 501(c)(3) tax-exempt status.
 - [ ] **GDPR & LGPD Consent**: Confirm cookie consent banners function correctly before initializing PostHog.
 
 ---

@@ -122,7 +122,7 @@ DO NOT use `puppeteer-core` — 50MB cold start, overkill for a receipt. `@react
 - Donation amount + date + currency (USD)
 - PayPal or Stripe order ID
 - "This receipt is provided for your records."
-- For US church donors: note that 501(c)(3) status confirmation is pending — do not claim tax deductibility until confirmed.
+- For US church donors: note the approved 501(c)(3) tax-exempt status — donations are tax-deductible to the extent allowed by law.
 
 ### Serverless route: `/api/receipts/generate`
 POST `{ donationId, userId }`

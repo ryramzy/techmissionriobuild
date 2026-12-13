@@ -229,7 +229,7 @@ export default function DonateClient() {
             </div>
           </div>
 
-          {/* 501(c)(3) pending status disclaimer */}
+          {/* 501(c)(3) tax-exempt status disclaimer */}
           <div className="bg-yellow-500/10 border border-yellow-500/30 rounded-2xl p-6 text-center mb-8 max-w-3xl mx-auto">
             <p className="text-yellow-400 text-sm font-semibold flex items-center justify-center gap-2">
               <span>⚠️</span>
