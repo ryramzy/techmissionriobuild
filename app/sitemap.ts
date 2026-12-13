@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/fellows",
     "/partner",
     "/donate",
+    "/sponsor",
     "/contact",
     "/privacy",
     "/terms",
