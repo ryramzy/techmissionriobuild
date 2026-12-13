@@ -80,7 +80,7 @@ export async function POST(req: NextRequest) {
         date: dateStr,
         donationId: donationId,
         paymentMethod: donation.paymentMethod ?? "stripe",
-        disclaimer: "TechMission Rio is currently pending 501(c)(3) status. This donation is not tax-deductible until IRS approval is confirmed.",
+        disclaimer: "TechMission Rio is a 501(c)(3) tax-exempt organization. This donation is tax-deductible to the extent allowed by law.",
       })
     )
 

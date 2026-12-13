@@ -240,8 +240,10 @@
     "fullTransparency": "Transparência Total",
     "fullTransparencyDesc": "Acompanhe seu impacto e veja resultados reais",
     "taxDeductible": "Status de Isenção Fiscal (EUA)",
-    "taxDeductibleDesc": "Status 501(c)(3) pendente de aprovação da IRS",
-    "pendingDisclaimer": "A TechMission Rio está atualmente aguardando a aprovação do status de isenção fiscal 501(c)(3). As doações não são dedutíveis de impostos até que a aprovação do IRS seja confirmada."
+    "mostPopular": "MAIS POPULAR",
+    "highImpact": "ALTO IMPACTO",
+    "taxDeductibleDesc": "Organização isenta de impostos 501(c)(3)",
+    "pendingDisclaimer": "A TechMission Rio é uma organização isenta de impostos 501(c)(3). As doações são dedutíveis de impostos na medida permitida por lei."
   },
   "Privacy": {
     "title": "Política de Privacidade",
