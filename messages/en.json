@@ -240,8 +240,10 @@
     "fullTransparency": "Full Transparency",
     "fullTransparencyDesc": "Track your impact and see real results",
     "taxDeductible": "Tax Exemption Status",
-    "taxDeductibleDesc": "501(c)(3) status pending IRS approval",
-    "pendingDisclaimer": "TechMission Rio is currently pending 501(c)(3) tax-exempt status. Donations are not tax-deductible until IRS approval is confirmed."
+    "mostPopular": "MOST POPULAR",
+    "highImpact": "HIGH IMPACT",
+    "taxDeductibleDesc": "501(c)(3) tax-exempt organization",
+    "pendingDisclaimer": "TechMission Rio is a 501(c)(3) tax-exempt organization. Donations are tax-deductible to the extent allowed by law."
   },
   "Privacy": {
     "title": "Privacy Policy",
